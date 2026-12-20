@@ -22,13 +22,13 @@
   "content_scripts": [
     {
       "matches": ["*://*.instagram.com/*"],
-      "js": ["content/instagram.js"],
-      "css": ["content/instagram.css"],
+      "js": ["content/instagram/instagram.js"],
+      "css": ["content/instagram/instagram.css"],
       "run_at": "document_start"
     },
     {
       "matches": ["*://*.youtube.com/*"],
-      "js": ["content/youtube.js"],
+      "js": ["content/youtube/youtube.js"],
       "run_at": "document_start"
     }
   ]
