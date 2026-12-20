@@ -1,9 +1,51 @@
 /* Reels nav button */
-a[href="/reels/"] {
+a[href='/reels/'] {
   display: none !important;
 }
 
 /* Reels on Explore page */
-html[data-page="explore"] main[role="main"] > div > div:not(:first-child) {
+html[data-page='explore'] main[role='main'] > div > div:not(:first-child) {
   visibility: hidden !important;
+}
+
+/* Next Reels on Reels page */
+html[data-page='reels']
+  main[role='main']
+  > div:nth-child(2)
+  > div:not(:first-child) {
+  display: none !important;
+}
+
+/* Infinite scroll after entering a Reel in Home page */
+html[data-page='reels']
+  div:has(> div:nth-child(1) video):has(> div:nth-child(2) video)
+  > div:not(:first-child) {
+  display: none !important;
+}
+
+/* Home infinite scroll */
+html[data-page='home']
+  main[role='main']
+  > div
+  > div
+  > div
+  > div:nth-child(3)
+  > div
+  > div
+  > div
+  > div
+  ~ article {
+  display: none !important;
+}
+
+/* Home infinite scroll loading div */
+html[data-page='home']
+  main[role='main']
+  > div
+  > div
+  > div
+  > div:nth-child(3)
+  > div
+  > div:nth-child(2) {
+  display: none !important;
 }
