@@ -1,0 +1,9 @@
+/* Reels nav button */
+a[href="/reels/"] {
+  display: none !important;
+}
+
+/* Reels on Explore page */
+html[data-page="explore"] main[role="main"] > div > div:not(:first-child) {
+  visibility: hidden !important;
+}

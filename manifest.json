@@ -21,8 +21,15 @@
 
   "content_scripts": [
     {
-      "matches": ["*://*.mozilla.org/*"],
-      "js": ["content/instagram.js", "content/youtube.js"]
+      "matches": ["*://*.instagram.com/*"],
+      "js": ["content/instagram.js"],
+      "css": ["content/instagram.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content/youtube.js"],
+      "run_at": "document_start"
     }
   ]
 }
