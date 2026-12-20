@@ -22,7 +22,7 @@
   "content_scripts": [
     {
       "matches": ["*://*.mozilla.org/*"],
-      "js": ["instagram.js", "youtube.js"]
+      "js": ["content/instagram.js", "content/youtube.js"]
     }
   ]
 }
