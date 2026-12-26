@@ -1,0 +1,112 @@
+@font-face {
+  font-family: 'Cascadia Code';
+  src: url('../fonts/CascadiaCode.woff2') format('woff2');
+}
+
+body {
+  width: 300px;
+  margin: 0;
+  font-family: 'Cascadia Code', monospace;
+}
+
+.title {
+  margin-left: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-direction: row;
+
+  img {
+    width: 32px;
+    height: 32px;
+  }
+
+  p {
+    font-size: 20px;
+    margin: 0;
+  }
+}
+
+.menu {
+  padding: 24px;
+}
+
+.config {
+  margin-top: 16px;
+  margin-left: 12px;
+
+  p {
+    font-size: 12px;
+    margin: 0 0 8px 0;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+.config-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+
+  label {
+    font-size: 14px;
+  }
+
+  input {
+    --width: 32px;
+    --ball: 10px;
+
+    appearance: none;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    width: var(--width);
+    height: calc(var(--ball) + 8px);
+    margin: 0 0 0 0;
+    padding: 2px;
+    border: 2px solid #343a40;
+    border-radius: 12px 4px 10px 5px / 5px 10px 4px 12px;
+    background: #e9ecef;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &::before {
+      content: '';
+      display: block;
+      width: var(--ball);
+      height: var(--ball);
+      border-radius: 50%;
+      background: #1e1e1e;
+      transition: transform 0.2s;
+    }
+
+    &:checked {
+      background: #b2f2bb;
+    }
+
+    &:checked::before {
+      transform: translateX(calc(var(--width) - var(--ball) - 8px));
+    }
+
+    &:focus-visible {
+      outline: 2px solid #1971c2;
+      outline-offset: 2px;
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+}

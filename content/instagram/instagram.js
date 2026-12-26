@@ -5,21 +5,40 @@
 //   3. Stop Reels infinite feed
 
 let lastPath = null;
+let block_on_instagram = true;
+
+const getPage = (path) => {
+  if (path === '/') return 'home';
+  else if (path.startsWith('/reels/')) return 'reels';
+  else if (path === '/explore/') return 'explore';
+  else return 'other';
+};
 
 const updatePage = () => {
   if (location.pathname === lastPath) return;
   lastPath = location.pathname;
 
-  if (lastPath === '/') document.documentElement.dataset.page = 'home';
-  else if (lastPath.startsWith('/reels/'))
-    document.documentElement.dataset.page = 'reels';
-  else if (lastPath === '/explore/')
-    document.documentElement.dataset.page = 'explore';
-  else document.documentElement.dataset.page = 'other';
+  document.documentElement.dataset.page = block_on_instagram
+    ? getPage(lastPath)
+    : 'ignore';
 };
 
-updatePage();
+const setBlockOnInstagram = (value) => {
+  block_on_instagram = value;
+  lastPath = null;
+  updatePage();
+};
+
 new MutationObserver(updatePage).observe(document, {
   childList: true,
   subtree: true,
+});
+
+browser.storage.onChanged.addListener((changes) => {
+  if (changes.block_on_instagram)
+    setBlockOnInstagram(changes.block_on_instagram.newValue);
+});
+
+browser.storage.local.get({ block_on_instagram: true }).then((result) => {
+  setBlockOnInstagram(result.block_on_instagram);
 });

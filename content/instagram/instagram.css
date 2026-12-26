@@ -1,5 +1,5 @@
 /* Reels nav button */
-a[href='/reels/'] {
+html:not([data-page='ignore']) a[href='/reels/'] {
   display: none !important;
 }
 

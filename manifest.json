@@ -1,13 +1,24 @@
 {
   "manifest_version": 3,
   "name": "Finite Scroll",
-  "version": "1.0",
+  "version": "1.1",
 
   "description": "A simple extension that removes infinite scrolling (zombie scrolling) from Instagram Reels and Youtube Shorts. Retake your attention control.",
 
   "icons": {
     "48": "icons/icon.svg",
-    "96": "icons/icon.svg"
+    "96": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  },
+
+  "action": {
+    "default_icon": {
+      "48": "icons/icon.svg",
+      "96": "icons/icon.svg",
+      "128": "icons/icon.svg"
+    },
+    "default_title": "Finite Scroll",
+    "default_popup": "popup/popup.html"
   },
 
   "browser_specific_settings": {
@@ -26,5 +37,7 @@
       "css": ["content/instagram/instagram.css"],
       "run_at": "document_start"
     }
-  ]
+  ],
+
+  "permissions": ["storage"]
 }
