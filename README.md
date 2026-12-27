@@ -12,9 +12,8 @@ helping you avoid getting hooked on short-form content.
 [Get it on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/finite-scroll-by-adriguada/)
 
 You can manually install this extension by uploading the ZIP package from
-**Releases** into about:debugging#/runtime/this-firefox, but this installation
-is not permantent and you will have to upload it again if you restart your
-browser.
+**Releases** to about:debugging#/runtime/this-firefox, but this installation is
+not permanent and you will have to upload it again if you restart your browser.
 
 ## Features
 
