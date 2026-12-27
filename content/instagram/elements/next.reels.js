@@ -1,7 +1,6 @@
-class NextReels {
+class NextReels extends Element {
   constructor() {
-    this.style = document.createElement('style');
-    this.style.textContent = `
+    super(`
       /* Next Reels on Reels page */
       main[role='main']
       > div:nth-child(2)
@@ -14,18 +13,6 @@ class NextReels {
       > div:not(:first-child) {
         display: none !important;
       }
-      `;
-  }
-
-  appliesTo(path) {
-    return path.startsWith('/reels/');
-  }
-
-  hide() {
-    document.documentElement.append(this.style);
-  }
-
-  restore() {
-    this.style.remove();
+      `);
   }
 }

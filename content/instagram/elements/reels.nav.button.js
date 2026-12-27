@@ -1,23 +1,10 @@
-class ReelsNavButton {
+class ReelsNavButton extends Element {
   constructor() {
-    this.style = document.createElement('style');
-    this.style.textContent = `
+    super(`
       /* Reels button in navigation bar */
       a[href='/reels/'] {
         display: none !important;
       }
-      `;
-  }
-
-  appliesTo(path) {
-    return true;
-  }
-
-  hide() {
-    document.documentElement.append(this.style);
-  }
-
-  restore() {
-    this.style.remove();
+      `);
   }
 }
