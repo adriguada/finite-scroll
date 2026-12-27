@@ -9,6 +9,10 @@ body {
   font-family: 'Cascadia Code', monospace;
 }
 
+.menu {
+  padding: 24px;
+}
+
 .title {
   margin-left: 6px;
   display: flex;
@@ -25,10 +29,6 @@ body {
     font-size: 20px;
     margin: 0;
   }
-}
-
-.menu {
-  padding: 24px;
 }
 
 .config {
