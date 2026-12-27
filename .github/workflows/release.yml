@@ -27,3 +27,10 @@ jobs:
           VERSION=$(jq -r .version manifest.json)
           gh release create "v$VERSION" web-ext-artifacts/*.zip \
             --target "$GITHUB_SHA" --generate-notes
+      - name: Submit to AMO
+        env:
+          WEB_EXT_API_KEY: ${{ secrets.AMO_API_KEY }}
+          WEB_EXT_API_SECRET: ${{ secrets.AMO_API_SECRET }}
+        run: >
+          npx web-ext sign --channel listed --approval-timeout 0 --ignore-files
+          package.json package-lock.json content/youtube
