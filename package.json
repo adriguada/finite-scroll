@@ -5,7 +5,9 @@
   "main": "background.js",
   "scripts": {
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "lint": "web-ext lint",
+    "build": "web-ext build --overwrite-dest --ignore-files package.json package-lock.json content/youtube"
   },
   "keywords": [],
   "author": "",
