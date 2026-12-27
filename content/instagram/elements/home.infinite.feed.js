@@ -14,4 +14,8 @@ class HomeInfiniteFeed extends Element {
       }
     `);
   }
+
+  appliesTo(path) {
+    return path === '/';
+  }
 }

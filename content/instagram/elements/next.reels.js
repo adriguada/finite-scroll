@@ -15,4 +15,8 @@ class NextReels extends Element {
       }
       `);
   }
+
+  appliesTo(path) {
+    return path.startsWith('/reels/');
+  }
 }

@@ -7,4 +7,8 @@ class ReelsNavButton extends Element {
       }
       `);
   }
+
+  appliesTo(path) {
+    return true;
+  }
 }

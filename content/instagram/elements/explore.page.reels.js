@@ -7,4 +7,8 @@ class ExplorePageReels extends Element {
       }
     `);
   }
+
+  appliesTo(path) {
+    return path === '/explore/';
+  }
 }
