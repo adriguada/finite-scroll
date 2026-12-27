@@ -1,26 +1,23 @@
-// Instagram Reels infinite scroll remover
-// This script has 3 goals, by modifying Instagram's CSS:
-//   1. Remove Reels button from the Instagram navigation bar
-//   2. Remove Reels from Explore page
-//   3. Stop Reels infinite feed
-
-let lastPath = null;
+// Control boolean for whether to block infinite scroll on Instagram.
+// This is set by the extension's popup menu.
 let block_on_instagram = true;
+let lastPath = null;
 
-const getPage = (path) => {
-  if (path === '/') return 'home';
-  else if (path.startsWith('/reels/')) return 'reels';
-  else if (path === '/explore/') return 'explore';
-  else return 'other';
-};
+const elements = [
+  new HomeInfiniteFeed(),
+  new ExplorePageReels(),
+  new ReelsNavButton(),
+  new NextReels(),
+];
 
 const updatePage = () => {
   if (location.pathname === lastPath) return;
   lastPath = location.pathname;
 
-  document.documentElement.dataset.page = block_on_instagram
-    ? getPage(lastPath)
-    : 'ignore';
+  for (const element of elements) {
+    if (block_on_instagram && element.appliesTo(lastPath)) element.hide();
+    else element.restore();
+  }
 };
 
 const setBlockOnInstagram = (value) => {
