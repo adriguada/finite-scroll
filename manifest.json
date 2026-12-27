@@ -34,6 +34,7 @@
     {
       "matches": ["*://*.instagram.com/*"],
       "js": [
+        "content/instagram/elements/element.js",
         "content/instagram/elements/home.infinite.feed.js",
         "content/instagram/elements/explore.page.reels.js",
         "content/instagram/elements/next.reels.js",
