@@ -10,6 +10,7 @@ const elements = [
   new ShortsHistoryShelves(),
   new ShortsProfileLink(),
   new ShortsSubscriptionsSection(),
+  new ShortsProfileShelves(),
 ];
 
 const updatePage = () => {

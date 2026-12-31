@@ -49,6 +49,7 @@
         "content/youtube/elements/shorts.search.shelves.js",
         "content/youtube/elements/shorts.history.shelves.js",
         "content/youtube/elements/shorts.profile.link.js",
+        "content/youtube/elements/shorts.profile.shelves.js",
         "content/youtube/elements/shorts.subscriptions.section.js",
         "content/youtube/youtube.js"
       ],
