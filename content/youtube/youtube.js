@@ -8,6 +8,7 @@ const elements = [
   new ShortsHomeShelves(),
   new ShortsSearchShelves(),
   new ShortsHistoryShelves(),
+  new ShortsProfileLink(),
 ];
 
 const updatePage = () => {

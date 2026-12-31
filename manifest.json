@@ -51,6 +51,7 @@
         "content/youtube/elements/shorts.home.shelves.js",
         "content/youtube/elements/shorts.search.shelves.js",
         "content/youtube/elements/shorts.history.shelves.js",
+        "content/youtube/elements/shorts.profile.link.js",
         "content/youtube/youtube.js"
       ],
       "run_at": "document_start"
