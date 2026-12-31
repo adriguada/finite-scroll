@@ -14,7 +14,8 @@ const elements = [
 
 const updatePage = () => {
   if (location.pathname === lastPath) return;
-  if (location.pathname.startsWith('/shorts/')) location.replace('/');
+  if (block_on_youtube && location.pathname.startsWith('/shorts/'))
+    location.replace('/');
 
   lastPath = location.pathname;
 
