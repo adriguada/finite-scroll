@@ -14,6 +14,8 @@ const elements = [
 
 const updatePage = () => {
   if (location.pathname === lastPath) return;
+  if (location.pathname.startsWith('/shorts/')) location.replace('/');
+
   lastPath = location.pathname;
 
   for (const element of elements) {
