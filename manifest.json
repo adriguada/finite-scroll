@@ -48,6 +48,7 @@
       "js": [
         "content/element.js",
         "content/youtube/elements/shorts.nav.button.js",
+        "content/youtube/elements/shorts.home.selves.js",
         "content/youtube/youtube.js"
       ],
       "run_at": "document_start"
