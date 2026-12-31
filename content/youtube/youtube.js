@@ -7,6 +7,7 @@ const elements = [
   new ShortsNavButton(),
   new ShortsHomeShelves(),
   new ShortsSearchShelves(),
+  new ShortsHistoryShelves(),
 ];
 
 const updatePage = () => {
