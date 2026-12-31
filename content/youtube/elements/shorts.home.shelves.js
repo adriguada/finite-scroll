@@ -9,6 +9,8 @@ class ShortsHomeShelves extends Element {
   }
 
   appliesTo(path) {
-    return path === '/';
+    return (
+      path === '/' || path.startsWith('/@') || path.startsWith('/feed/you')
+    );
   }
 }
