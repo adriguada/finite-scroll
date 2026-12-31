@@ -1,4 +1,4 @@
-class ShortsHomeSelves extends Element {
+class ShortsHomeShelves extends Element {
   constructor() {
     super(`
         /* Shorts selves in Home feed*/

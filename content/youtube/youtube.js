@@ -3,7 +3,7 @@
 let block_on_youtube = true;
 let lastPath = null;
 
-const elements = [new ShortsNavButton(), new ShortsHomeSelves()];
+const elements = [new ShortsNavButton(), new ShortsHomeShelves()];
 
 const updatePage = () => {
   if (location.pathname === lastPath) return;
