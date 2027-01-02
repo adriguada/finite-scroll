@@ -33,4 +33,4 @@ jobs:
           WEB_EXT_API_SECRET: ${{ secrets.AMO_API_SECRET }}
         run: >
           npx web-ext sign --channel listed --approval-timeout 0 --ignore-files
-          package.json package-lock.json
+          package.json package-lock.json test playwright.config.js test-results

@@ -6,14 +6,16 @@
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "lint": "web-ext lint",
-    "build": "web-ext build --overwrite-dest --ignore-files package.json package-lock.json"
+    "test": "playwright test",
+    "lint": "web-ext lint --ignore-files test playwright.config.js test-results",
+    "build": "web-ext build --overwrite-dest --ignore-files package.json package-lock.json test playwright.config.js test-results"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "prettier": "3.10.3",
     "web-ext": "^10.10.0"
   }
