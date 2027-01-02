@@ -1,6 +1,6 @@
 // Control boolean for whether to block infinite scroll on Instagram.
 // This is set by the extension's popup menu.
-let block_on_instagram = true;
+let block_on_instagram = false;
 let lastPath = null;
 
 const elements = [

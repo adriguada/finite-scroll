@@ -1,6 +1,6 @@
 // Control boolean for whether to block infinite scroll on YouTube.
 // This is set by the extension's popup menu.
-let block_on_youtube = true;
+let block_on_youtube = false;
 let lastPath = null;
 
 const elements = [
